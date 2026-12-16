@@ -6,7 +6,7 @@ menu: { main: { weight: 15 } }
 
 {{% blocks/lead color="primary" %}}
 
-A continuació trobaràs el **calendari d’activitats previstes per al 2025**.
+A continuació trobaràs el **calendari d’activitats previstes per al 2026**.
 
 {{% /blocks/lead %}}
 {{% blocks/section color="secondary" type="row" %}}
@@ -14,10 +14,10 @@ A continuació trobaràs el **calendari d’activitats previstes per al 2025**.
 <div class="col-lg-4">
   <div class="text-center mb-4">
     <i class="fas fa-calendar-alt fa-3x mb-3"></i>
-    <h3>1–24 de desembre <br><br> Inscripcions al 70è Concurs de Pessebres</h3>
+    <h3>1–26 de desembre <br><br> Inscripcions al 71è Concurs de Pessebres</h3>
   </div>
 
-  <p><strong>Període d’inscripcions:</strong> de l’1 al 24 de desembre de 2025.</p>
+  <p><strong>Període d’inscripcions:</strong> de l’1 al 26 de desembre de 2026.</p>
 
   <p><span class="emoji">📸</span> <strong>Participació digital:</strong>  
   Envia una o més fotos del teu pessebre i un vídeo explicant-lo i mostrant on és el caganer.  
@@ -25,7 +25,7 @@ A continuació trobaràs el **calendari d’activitats previstes per al 2025**.
   o per WhatsApp al <a href="https://wa.me/34625485223" target="_blank">625 48 52 23</a>.</p>
 
   <p><span class="emoji">🏠</span> <strong>Visita presencial del pessebre:</strong>  
-  El jurat visitarà els pessebres inscrits els dies <strong>20 i 26 de desembre</strong>.  
+  Visitarem els pessebres de qui hagi escollit aquesta modalitat els dies <strong>26 i 27 de desembre</strong>.  
   Només cal avisar-nos per correu o telèfon als mateixos contactes.</p>
 </div>
 
@@ -35,9 +35,9 @@ A continuació trobaràs el **calendari d’activitats previstes per al 2025**.
     <h3>27 de desembre <br><br> Caminada al pessebre del Castellot</h3>
   </div>
 
-  <p>Per segon any consecutiu organitzem la caminada per veure el pessebre del Castellot.</p>
+  <p>Un any més organitzem la caminada per veure el pessebre del Castellot.</p>
 
-  <p><span class="emoji">📅</span> <strong>Dissabte 27 de desembre de 2025</strong><br>
+  <p><span class="emoji">📅</span> <strong>Diumenge 27 de desembre de 2026</strong><br>
   <span class="emoji">🕚</span> <strong>Hora:</strong> 11:00 h<br>
   <span class="emoji">📍</span> <strong>Punt de trobada:</strong> Davant de l’Església d’Artesa de Segre</p>
 
@@ -73,10 +73,10 @@ Participa al Repte del Pessebre Perdut!
 <div class="row justify-content-center">
   <div class="col-lg-8">
     <ul class="list-unstyled">
-      <li><strong>1–24 de desembre 2025</strong> <br> Inscripcions al 70è Concurs de Pessebres (digital o visita presencial).</li>
-      <li><strong>20 i 26 de desembre 2025</strong> <br> Visites del jurat als pessebres inscrits.</li>
-      <li><strong>27 de desembre 2025</strong> <br> Caminada al Castellot i visita al pessebre.</li>
-      <li><strong>6 de gener 2026</strong> <br> Lliurament de premis del Concurs de Pessebres.</li>
+      <li><strong>1–26 de desembre 2026</strong> <br> Inscripcions al 71è Concurs de Pessebres (digital o visita presencial).</li>
+      <li><strong>26 i 27 de desembre 2026</strong> <br> Visites presencials als pessebres inscrits.</li>
+      <li><strong>27 de desembre 2026</strong> <br> Caminada al Castellot i visita al pessebre.</li>
+      <li><strong>6 de gener 2027</strong> <br> Lliurament de premis del Concurs de Pessebres.</li>
     </ul>
   </div>
 </div>

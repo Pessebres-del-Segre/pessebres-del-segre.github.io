@@ -6,11 +6,11 @@ menu: { main: { weight: 20 } }
 
 {{% blocks/lead color="primary" %}}
 
-Descobreix tota la informació sobre el **70è Concurs de Pessebres d'Artesa de Segre**.
+Descobreix tota la informació sobre el **71è Concurs de Pessebres d'Artesa de Segre**.
 
 <p class="mt-4">
 <a href="https://pessebres-del-segre.github.io/blog/2026/01/07/resultats-70%C3%A8-concurs-de-pessebres/" target="_blank" class="btn btn-secondary" style="color: white;">
-    <i class="fas fa-trophy mr-2"></i> Mira els resultats del 70é Concurs de Pessebres!
+    <i class="fas fa-trophy mr-2"></i> Mira els resultats del 70é Concurs de Pessebres (edició anterior)!
     </a>
 </p>
 
@@ -82,8 +82,8 @@ Descobreix tota la informació sobre el **70è Concurs de Pessebres d'Artesa de 
 <div class="row justify-content-center">
   <div class="col-lg-8 text-center">
     <i class="fas fa-trophy fa-3x mb-3 text-warning"></i>
-    <h3>6 de gener de 2026</h3>
-    <p>L'entrega de premis del 70è Concurs de Pessebres tindrà lloc el <strong>6 de gener de 2026</strong>, després de la Missa a l'<strong>Església de la Mare de Déu de l'Assumpció d'Artesa de Segre</strong>.</p>
+    <h3>6 de gener de 2027</h3>
+    <p>L'entrega de premis del 71è Concurs de Pessebres tindrà lloc el <strong>6 de gener de 2027</strong>, després de la Missa a l'<strong>Església de la Mare de Déu de l'Assumpció d'Artesa de Segre</strong>.</p>
     <div class="alert alert-success mt-4">
       <h4><i class="fas fa-church"></i> Lloc de celebració</h4>
       <p class="mb-0"><strong>Església de la Mare de Déu de l'Assumpció</strong><br>Artesa de Segre</p>
