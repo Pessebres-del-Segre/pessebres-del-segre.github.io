@@ -9,7 +9,7 @@ sectionPagesMenu: main
 Participa al concurs!
 </a>
 <a class="btn btn-lg btn-warning me-3 mb-4" href="https://pessebres-del-segre.github.io/repte/#/">
-Participa al Repte del Pessebre Perdut!
+Participa al Repte dels Refranys!
 </a>
 <a class="btn btn-lg btn-primary me-3 mb-4" href="/activitats/">
 Totes les activitats <i class="fas fa-arrow-alt-circle-right ms-2"></i>
@@ -53,18 +53,17 @@ Vine a l’entrega de premis el 6 de gener i celebra amb nosaltres la tradició 
 
 {{% blocks/section color="primary" %}}
 
-<h2 class="text-center pb-4">Participa al Repte del Pessebre Perdut!</h2>
+<h2 class="text-center pb-4">Participa al Repte dels Refranys de Nadal!</h2>
 
-<h3 class="pb-4">El pessebre d'Artesa de Segre s'ha perdut!</h3>
-Participa al repte del pessebre d’Artesa! Diverses peces del pessebre s’han escampat pels comerços del poble. Busca-les,
-escaneja els codis QR i descobreix les pistes que t’ajudaran a resoldre el misteri.
-Aconseguiràs trobar qui ha amagat el pessebre?
+<h3 class="pb-4">Quants refranys de Nadal coneixes?</h3>
+Busca els codis QR pels comerços d’Artesa. Cada QR et mostrarà l’inici d’un refrany català de Nadal:
+escaneja'l i completa'l! No cal registrar-se.
 <div class="pt-4">
-A mesura que trobis certs codis, desbloquejaràs fragments del conte del caganer perdut… fins a descobrir qui ha amagat el pessebre!
+Un cop completat el refrany, podràs votar quin dels 4 refranys de Nadal t’agrada més. Entre tots farem el rànquing dels refranys més votats!
 </div>
 <div class="pt-4 text-center">
 <a class="btn btn-lg btn-warning me-3 mb-4" href="https://pessebres-del-segre.github.io/repte/#/">
-Participa al Repte!</i>
+Participa al Repte!
 </a>
 </div>
 {{% /blocks/section %}}

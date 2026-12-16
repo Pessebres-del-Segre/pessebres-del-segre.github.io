@@ -48,17 +48,17 @@ A continuació trobaràs el **calendari d’activitats previstes per al 2026**.
 <div class="col-lg-4">
   <div class="text-center mb-4">
     <i class="fas fa-search fa-3x mb-3"></i>
-    <h3>Desembre <br><br> Repte del Pessebre Perdut</h3>
+    <h3>Desembre <br><br> Repte dels Refranys de Nadal</h3>
   </div>
 
-  <p>Participa al <strong>Repte del Pessebre Perdut</strong>, un joc de pistes pels comerços d’Artesa.  
-  Cerca els escenaris del Pessebre d’Artesa, escaneja els codis QR i descobreix, capítol a capítol, el conte del pessebre.</p>
+  <p>Participa al <strong>Repte dels Refranys de Nadal</strong> pels comerços d’Artesa.  
+  Escaneja els codis QR, completa cada refrany català i vota quin és el teu preferit: els més votats entre tothom formaran el rànquing de refranys.</p>
 
   <p>Activitat organitzada conjuntament amb l’<strong>Associació de Comerciants d’Artesa de Segre</strong> i <strong>Institut Els Planells</strong>.</p>
 
   <p class="text-center mt-4">
 <a class="btn btn-lg btn-warning me-3 mb-4" href="https://pessebres-del-segre.github.io/repte/#/">
-Participa al Repte del Pessebre Perdut!
+Participa al Repte dels Refranys!
 </a>
   </p>
 </div>
