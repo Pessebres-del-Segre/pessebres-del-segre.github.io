@@ -14,13 +14,13 @@ Participa al Repte del Pessebre Perdut!
 <a class="btn btn-lg btn-primary me-3 mb-4" href="/activitats/">
 Totes les activitats <i class="fas fa-arrow-alt-circle-right ms-2"></i>
 </a>
-<p class="lead mt-5 text-white">70é Concurs de Pessebres d’Artesa de Segre i Comarca</p>
+<p class="lead mt-5 text-white">71è Concurs de Pessebres d’Artesa de Segre i Comarca</p>
 {{< blocks/link-down color="info" >}}
 {{< /blocks/cover >}}
 
 
 {{% blocks/lead color="primary" %}}
-Els Pessebres del Segre celebren enguany la seva 70a edició! Un concurs obert a tothom: ciutadans, entitats, comerços i
+Els Pessebres del Segre celebren enguany la seva 71a edició! Un concurs obert a tothom: ciutadans, entitats, comerços i
 associacions. Tots junts per mantenir viva la tradició del Nadal artesenc i compartir la creativitat de cada racó del
 municipi.
 
@@ -36,10 +36,10 @@ No et deixis el caganer!
 {{% /blocks/feature %}}
 
 {{% blocks/feature icon="fab fa-2" title="Apunta't al concurs!"%}}
-Envia'ns el teu pessebre per Whatsapp <a href="https://wa.me/0034625485223" target="_blank">(link)</a> o per correu
+Envia'ns fotos i un vídeo del teu pessebre per Whatsapp <a href="https://wa.me/0034625485223" target="_blank">(link)</a> o per correu
 concurspessebresartesa@gmail.com
 
-Si vols, fem visita presencial el 20 i 26 de desembre!
+Si vols, fem visita presencial els dies 26 i 27 de desembre!
 
 {{% /blocks/feature %}}
 
@@ -84,7 +84,7 @@ Vine a passar un matí especial aquestes festes! 🌟
 
 Farem una caminada fins al Castellot per veure el pessebre i gaudir de les vistes espectaculars d’Artesa.
 
-📅 **Quan?** Dissabte, 27 de desembre, 2025
+📅 **Quan?** Diumenge, 27 de desembre, 2026
 
 🕚 **Hora?** Sortida a les 11:00 h
 
